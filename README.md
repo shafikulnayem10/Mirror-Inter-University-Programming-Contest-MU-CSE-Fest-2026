@@ -15,7 +15,7 @@ A collection of my problem-solving files and contest resources for the **[Mirror
 
 ## Contest Achievement
 
-Achieved **13th Place** in the [Mirror] Inter University Programming Contest – MU CSE Fest 2026.
+Achieved **6th Place** in the [Mirror] Inter University Programming Contest – MU CSE Fest 2026.
 
 ## Repository Structure
 
