@@ -13,6 +13,10 @@ A collection of my problem-solving files and contest resources for the **[Mirror
 | Problems | 11 |
 | Host | Progsity |
 
+## Contest Achievement
+
+Achieved **13th Place** in the [Mirror] Inter University Programming Contest – MU CSE Fest 2026.
+
 ## Repository Structure
 
 ```text
