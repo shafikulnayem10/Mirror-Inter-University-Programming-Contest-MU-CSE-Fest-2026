@@ -35,9 +35,9 @@ Mirror-Inter-University-Programming-Contest-MU-CSE-Fest-2026/
 
 | Problem | Title | File | Language | Status |
 |---|---|---|---|---|
-| C | Combined GCDs | `problemC.py` | Python 3 | Saved solution; judge status not recorded here |
-| G | Government's Critical Decision | `problemG.cpp` | C++ | An earlier submission received Wrong Answer; this file needs further verification |
-| K | K-Way MEX | `problemK.py` | Python 3 | Attempt saved; not confirmed Accepted |
+| C | Combined GCDs | `problemC.py` | Python 3 | Saved solution;  |
+| G | Government's Critical Decision | `problemG.cpp` | C++ | An earlier submission received Wrong Answer; |
+| K | K-Way MEX | `problemK.py` | Python 3 | Attempt saved;  |
 
 > **Note:** A solution file being present in this repository does not mean it has been accepted. Submission status should be updated only after checking the contest judge.
 
