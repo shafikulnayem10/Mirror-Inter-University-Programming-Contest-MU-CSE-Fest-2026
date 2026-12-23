@@ -12,10 +12,13 @@ A collection of my problem-solving files and contest resources for the **[Mirror
 | Format | ICPC rules · Team |
 | Problems | 11 |
 | Host | Progsity |
+| Official standings | [View standings on Progsity](https://www.progsity.io/en/contests/mirror-inter-university-programming-contest-mu-cse-fest-2026?tab=standings&board=mirror) |
 
 ## Contest Achievement
 
 Achieved **6th Place** in the [Mirror] Inter University Programming Contest – MU CSE Fest 2026.
+
+Official standings: [Progsity standings (Mirror board)](https://www.progsity.io/en/contests/mirror-inter-university-programming-contest-mu-cse-fest-2026?tab=standings&board=mirror)
 
 ## Repository Structure
 
@@ -87,6 +90,7 @@ Provide input according to the corresponding problem statement.
 
 - `Problem Set/` contains the contest problem-set PDF.
 - `Ranking/` contains a saved standings screenshot.
+- Live standings: [Progsity standings (Mirror board)](https://www.progsity.io/en/contests/mirror-inter-university-programming-contest-mu-cse-fest-2026?tab=standings&board=mirror)
 
 ## Progress
 
